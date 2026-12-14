@@ -10,18 +10,18 @@ Nothing was altered: every file is byte-identical to Sefaria's (MD5 as published
 
 ## Contents
 
-The files are attached to the GitHub **release** (too large for the repository itself), as ZIP archives that keep
-Sefaria's paths:
+The files are in the folder `archives/` as ZIP archives under 95 MB each (GitHub's file limit is 100 MB), split by
+category and, where needed, by sub-category; inside, Sefaria's paths are kept:
 
-| Asset | Content |
+| Archives | Content |
 |---|---|
-| `json-<Category>.zip` (14 archives: Tanakh, Mishnah, Talmud, Tosefta, Midrash, Halakhah, Responsa, Kabbalah, Chasidut, Jewish Thought, Musar, Liturgy, Reference, Second Temple) | all 19,875 text versions as JSON (`json/<categories>/<title>/<language>/<version>.json`, incl. the `merged.json` files) |
-| `links.zip` | all intertextual links (`links/links0.csv` …) |
+| `json-<Category>[-<Sub-category>…].zip` | all 19,875 text versions as JSON (`json/<categories>/<title>/<language>/<version>.json`, incl. the `merged.json` files) |
+| `links-….zip` | all intertextual links (`links/links0.csv` …) |
 | `schemas.zip` | structure of every book (6,607 `schemas/<title>.json`) |
 | `misc.zip`, `table_of_contents.json`, `books.json` | table of contents and the catalog of the export |
 
 In the repository: `catalog.tsv` (every text file with title, language, version, **license**, source, size, MD5 and the
-archive that contains it), `SHA256SUMS` for the release assets, and `scripts/` to download a fresh copy and pack it.
+archive that contains it), `SHA256SUMS` for the archives, and `scripts/` to download a fresh copy and pack it.
 
 ZIP archives allow reading single files: a program can fetch only the archive's directory and then the one entry it
 needs with HTTP range requests.
@@ -41,6 +41,6 @@ Sefaria publication. Sefaria's code and data terms: https://github.com/Sefaria/S
 
 Vollständige Kopie des öffentlichen **Sefaria-Exports** (Stand 30. November 2026), damit Safran – und alle anderen –
 weiterarbeiten können, falls Sefaria den Export oder die API einschränkt. Alle Dateien sind unverändert (MD5 in
-`catalog.tsv`). Die Texte liegen als ZIP-Archive je Bereich im **Release**, dazu Verknüpfungen, Buchstrukturen,
+`catalog.tsv`). Die Texte liegen als ZIP-Archive (je unter 95 MB, nach Bereichen) im Ordner `archives/`, dazu Verknüpfungen, Buchstrukturen,
 Inhaltsverzeichnis und Katalog. Jeder Text behält seine Lizenz (siehe oben und `catalog.tsv`); nicht-kommerzielle Texte
 nur nicht-kommerziell nutzen, ND-Texte nur unverändert. Keine offizielle Veröffentlichung von Sefaria.
