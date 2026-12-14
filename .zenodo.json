@@ -1,0 +1,15 @@
+{
+  "title": "Sefaria mirror: complete copy of the Sefaria-Export (texts, links, schemas) and Sefaria topics",
+  "upload_type": "dataset",
+  "version": "2026-11-30",
+  "description": "Unaltered copy of the public bulk export of the Sefaria library (Sefaria-Export, last export 30 November 2026): all 19,875 text versions as JSON, all intertextual links, the schemas of 6,607 books, the table of contents and the catalog, packed in ZIP archives under 95 MB that keep Sefaria's paths; byte-identical to the originals (MD5 per file in catalog.tsv). Added: Sefaria's 4,107 topics as returned by the public API on 14 December 2026. Each text keeps its own license as given by Sefaria (Public Domain/CC0, CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA, CC BY-NC-ND, unknown), listed per file in catalog.tsv; use each text according to its license and credit Sefaria and the source named in versionSource. Not an official Sefaria publication. Kept as a fallback source for the Safran library (https://github.com/mitkin89/Safran).",
+  "creators": [{ "name": "Sefaria" }],
+  "contributors": [{ "name": "Itkin, Igor Mendel", "type": "DataCurator" }],
+  "license": "other-open",
+  "keywords": ["Sefaria", "Jewish texts", "Tanakh", "Talmud", "Mishnah", "Midrash", "Halakhah", "mirror", "bulk export"],
+  "related_identifiers": [
+    { "identifier": "https://github.com/Sefaria/Sefaria-Export", "relation": "isIdenticalTo", "scheme": "url" },
+    { "identifier": "https://www.sefaria.org", "relation": "isDerivedFrom", "scheme": "url" },
+    { "identifier": "https://github.com/mitkin89/Safran", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
