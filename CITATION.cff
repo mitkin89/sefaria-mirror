@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite Sefaria for the texts; cite this mirror for the copy itself."
+type: dataset
+title: "Sefaria mirror: complete copy of the Sefaria-Export (texts, links, schemas) and Sefaria topics"
+authors:
+  - name: Sefaria
+version: "2026-11-30"
+doi: "10.5281/zenodo.25215456"
+repository-code: "https://github.com/mitkin89/sefaria-mirror"
+contact:
+  - family-names: Itkin
+    given-names: Igor Mendel
+references:
+  - type: data
+    title: "Sefaria-Export"
+    authors: [{name: Sefaria}]
+    url: "https://github.com/Sefaria/Sefaria-Export"

@@ -1,5 +1,7 @@
 # Sefaria mirror
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25215456.svg)](https://doi.org/10.5281/zenodo.25215456)
+
 *Deutsch weiter unten.*
 
 A complete copy of the public **[Sefaria-Export](https://github.com/Sefaria/Sefaria-Export)** (the bulk export of the
@@ -32,6 +34,7 @@ needs with HTTP range requests.
 Each text keeps the license Sefaria gives for it (field `license` in the file and in `catalog.tsv`): Public Domain / PD
 7,274 (incl. CC0 1,431), CC BY 1,002, CC BY-SA 316, CC BY-NC 1,049, CC BY-NC-SA 1, CC BY-NC-ND 39, “unknown” 1,938,
 none given 145; the 8,111 `merged.json` files combine several versions, listed in their field `versions`.
+Archived on Zenodo: doi:[10.5281/zenodo.25215456](https://doi.org/10.5281/zenodo.25215456) (version 2026-11-30).
 Use each text according to its own license and credit Sefaria and the source named in `versionSource`.
 Non-commercial (NC) texts may only be used non-commercially; ND texts only unchanged. This mirror is not an official
 Sefaria publication. Sefaria's code and data terms: https://github.com/Sefaria/Sefaria-Export#license
