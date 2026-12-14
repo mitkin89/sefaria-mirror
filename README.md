@@ -19,6 +19,7 @@ category and, where needed, by sub-category; inside, Sefaria's paths are kept:
 | `links-….zip` | all intertextual links (`links/links0.csv` …) |
 | `schemas.zip` | structure of every book (6,607 `schemas/<title>.json`) |
 | `misc.zip`, `table_of_contents.json`, `books.json` | table of contents and the catalog of the export |
+| `topics-list.zip`, `topics-<a…z, 0…9, _>.zip` | **not part of the export:** Sefaria's topics (4,107), saved on 14 December 2026 from the public API exactly as Safran requests them (`/api/topics?limit=0` and `/api/v2/topics/<slug>?with_refs=1&with_links=1&annotate_time_period=0`), as `topics/list.json` and `topics/t/<slug>.json`; script `scripts/topics.py` |
 
 In the repository: `catalog.tsv` (every text file with title, language, version, **license**, source, size, MD5 and the
 archive that contains it), `SHA256SUMS` for the archives, and `scripts/` to download a fresh copy and pack it.
@@ -41,6 +42,6 @@ Sefaria publication. Sefaria's code and data terms: https://github.com/Sefaria/S
 
 Vollständige Kopie des öffentlichen **Sefaria-Exports** (Stand 30. November 2026), damit Safran – und alle anderen –
 weiterarbeiten können, falls Sefaria den Export oder die API einschränkt. Alle Dateien sind unverändert (MD5 in
-`catalog.tsv`). Die Texte liegen als ZIP-Archive (je unter 95 MB, nach Bereichen) im Ordner `archives/`, dazu Verknüpfungen, Buchstrukturen,
+`catalog.tsv`). Die Texte liegen als ZIP-Archive (je unter 95 MB, nach Bereichen) im Ordner `archives/`, dazu Verknüpfungen, Buchstrukturen, die Themen (aus der API, 14. Dezember 2026),
 Inhaltsverzeichnis und Katalog. Jeder Text behält seine Lizenz (siehe oben und `catalog.tsv`); nicht-kommerzielle Texte
 nur nicht-kommerziell nutzen, ND-Texte nur unverändert. Keine offizielle Veröffentlichung von Sefaria.
